@@ -6,7 +6,7 @@ $$
 |a_i-b_i| \le 5\sqrt{\min(a_i,b_i)} .
 $$
 
-[Read the proof](Proof.md). It adapts the construction of [Howe, Huffman, Kohlmeyer and Kruer](https://hexagonmath.org/pdf/2611.00758v1) for [Erdős 1145](https://www.erdosproblems.com/1145). A matching of the earlier values reserves enough space for every stage. Five extra bands in the count suffice to separate the contributions of two consecutive scales.
+[Read the proof](Proof.md). It adapts the construction of [Howe, Huffman, Kohlmeyer and Kruer](https://hexagonmath.org/pdf/2611.00758v1) for [Erdős 1145](https://www.erdosproblems.com/1145). Their bound is 47005. A matching of the earlier values reserves enough space for every stage. Five extra bands in the count suffice to separate the contributions of two consecutive scales.
 
 ## Lean checks
 
