@@ -1,0 +1,10 @@
+name = "balanced_complements"
+defaultTargets = ["Balance"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Balance"
